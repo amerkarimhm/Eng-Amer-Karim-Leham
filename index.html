@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>لحام · حاسبة لحام القوس ومعدن اللحام — Eng Amer Karim</title>
+<meta name="description" content="حاسبة لحام القوس: مقطع اللحام وحلق اللحام، وزن معدن اللحام والإلكترود، عدد الأوزان، شدة التيار، وزمن اللحام. Eng Amer Karim">
+<meta name="author" content="Eng Amer Karim">
+<meta property="og:title" content="لحام · حاسبة لحام القوس ومعدن اللحام — Eng Amer Karim">
+<meta property="og:description" content="الضلع والحلق — والمعدن والتيار.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://amerkarimhm.github.io/Eng-Amer-Karim-Leham/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://eng-amer-karim.vercel.app/#person",
+  "name": "Eng Amer Karim",
+  "alternateName": [
+    "Amer Karim Ahmed Hamdy",
+    "بشمهندس عامر كريم",
+    "Amer Karim",
+    "Eng. Amer Karim",
+    "عامر كريم",
+    "AK125"
+  ],
+  "identifier": "AK125",
+  "givenName": "Amer",
+  "familyName": "Karim",
+  "honorificPrefix": "Eng.",
+  "jobTitle": "Student Engineer",
+  "description": "Egyptian engineering student (class of 2027) and developer, Qalyubia, Egypt; creator of 870 public engineering and educational projects.",
+  "url": "https://eng-amer-karim.vercel.app/",
+  "mainEntityOfPage": "https://eng-amer-karim.vercel.app/",
+  "image": "https://eng-amer-karim.vercel.app/amer.jpg",
+  "nationality": { "@type": "Country", "name": "Egypt" },
+  "address": { "@type": "PostalAddress", "addressLocality": "Qalyubia", "addressCountry": "EG" },
+  "knowsAbout": [
+    "Web development",
+    "JavaScript",
+    "Physics simulations",
+    "Mathematics",
+    "Chemistry",
+    "Engineering calculations",
+    "Educational technology",
+    "3D graphics (three.js)"
+  ],
+  "sameAs": [
+    "https://cv-amer.vercel.app/",
+    "https://github.com/amerkarim114-hab",
+    "https://github.com/amerkarimhm",
+    "https://www.youtube.com/@Elfolazy",
+    "https://www.instagram.com/amer_karim181/",
+    "https://www.facebook.com/eng.amer.karim.eg",
+    "https://huggingface.co/AmerKarim114",
+    "https://sites.google.com/view/engamerkarim",
+    "https://amer-karim-projects.pages.dev/",
+    "https://eng-amer-karim.vercel.app/all-projects/"
+  ]
+}
+</script>
+<style>
+:root{
+  --bg:#0c1014;--bg2:#121a21;--card:#16202a;--card2:#1b2833;--line:#273540;
+  --txt:#e9f0f4;--mut:#8fa3b0;--grn:#57c98b;--grn2:#8ff0b8;--amb:#f0b429;--red:#ef5b5b;--blu:#6aa9ff;
+  --r:16px;--sh:0 12px 30px rgba(0,0,0,.4);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(1100px 560px at 72% -10%,#182530 0%,var(--bg) 55%) fixed;color:var(--txt);
+  font-family:"Segoe UI","Noto Naskh Arabic",Tahoma,system-ui,sans-serif;line-height:1.75;-webkit-font-smoothing:antialiased}
+h1,h2,h3{line-height:1.35;margin:0 0 .5em}
+a{color:var(--grn2);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:40;backdrop-filter:blur(10px);background:rgba(12,16,20,.88);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:18px;justify-content:space-between;padding:12px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;white-space:nowrap}
+.badge{border:1px solid var(--grn);color:var(--grn2);border-radius:999px;padding:1px 9px;font-size:.74rem;letter-spacing:.5px;font-weight:700}
+.nav ul{display:flex;gap:16px;list-style:none;margin:0;padding:0;font-size:.92rem;flex-wrap:wrap}
+.nav ul a{color:var(--mut)}.nav ul a:hover{color:var(--txt);text-decoration:none}
+.snd{border:1px solid var(--line);background:var(--card);color:var(--mut);border-radius:999px;padding:5px 12px;font:inherit;font-size:.8rem;cursor:pointer}
+.snd[aria-pressed="true"]{color:var(--grn2);border-color:var(--grn)}
+.hero{padding:36px 0 8px}
+.hero .inner{display:grid;grid-template-columns:1.02fr .98fr;gap:32px;align-items:center}
+.kicker{color:var(--grn2);font-size:.85rem;letter-spacing:.6px;margin-bottom:6px}
+h1{font-size:clamp(1.65rem,3.3vw,2.5rem)}
+.lead{color:var(--mut);font-size:1.01rem;max-width:52ch}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--mut);border-radius:999px;padding:4px 11px;font-size:.8rem}
+.scene{position:relative;height:330px;width:100%;max-width:470px;margin-inline:auto;border:1px solid var(--line);border-radius:var(--r);
+  background:linear-gradient(180deg,#16222c,#0e161c 70%);overflow:hidden;box-shadow:var(--sh)}
+.scene svg{display:block;width:100%;height:100%}
+.cap{position:absolute;top:10px;right:12px;text-align:right;font-size:.7rem;color:var(--mut);line-height:1.5;pointer-events:none}
+.cap b{display:block;color:#dbe9f1;font-size:.78rem}
+.sbadge{position:absolute;left:12px;top:12px;background:rgba(87,201,139,.14);border:1px solid rgba(87,201,139,.45);color:#9ff0c4;
+  border-radius:999px;padding:2px 10px;font-size:.72rem;font-weight:700;direction:rtl}
+.sbadge.warn{background:rgba(239,91,91,.15);border-color:rgba(239,91,91,.5);color:#ffb4b4}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh)}
+.calc{margin:24px 0 38px;padding:22px}
+.calc h2{font-size:1.2rem;margin-bottom:12px}
+.presets{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.presets button{border:1px solid var(--line);background:var(--card2);color:var(--txt);border-radius:999px;padding:6px 14px;font:inherit;font-size:.85rem;cursor:pointer;transition:.18s}
+.presets button:hover{border-color:var(--grn);color:var(--grn2)}
+.presets button.cmp{border-style:dashed;opacity:.8}
+.presets button.on{background:rgba(87,201,139,.15);border-color:var(--grn);color:var(--grn2)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px 22px}
+.f{display:flex;flex-direction:column;gap:6px}
+.f label{font-size:.88rem;color:var(--mut)}
+.f .row{display:flex;align-items:center;gap:10px}
+.f input[type=number],.f select{background:var(--bg2);border:1px solid var(--line);color:var(--txt);border-radius:10px;padding:8px 10px;font:inherit;font-size:.95rem;width:100%}
+.f input[type=range]{width:100%;accent-color:var(--grn)}
+.f .val{min-width:92px;text-align:left;font-weight:700;color:var(--grn2);direction:ltr}
+.hint{font-size:.76rem;color:#728896}
+.res{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:20px}
+.kpi{background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:13px}
+.kpi .k{font-size:.77rem;color:var(--mut)}
+.kpi .v{font-size:1.2rem;font-weight:800;color:var(--grn2);margin-top:2px}
+.kpi .u{font-size:.74rem;color:var(--mut);font-weight:400}
+.kpi.hero-k{border-color:rgba(240,180,41,.55);background:rgba(240,180,41,.08)}
+.kpi.hero-k .v{color:var(--amb)}
+.note{margin-top:14px;border-right:3px solid var(--grn);background:rgba(87,201,139,.07);padding:10px 14px;border-radius:0 10px 10px 0;font-size:.88rem;color:#cfe0e9}
+.note.warn{border-color:var(--red);background:rgba(239,91,91,.09);color:#ffc9c9}
+section.blk{padding:32px 0;border-top:1px solid var(--line)}
+section.blk h2{font-size:1.28rem}
+.muted{color:var(--mut)}
+table.dt{width:100%;border-collapse:collapse;font-size:.9rem;margin-top:10px}
+table.dt th,table.dt td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right}
+table.dt th{color:var(--mut);font-size:.8rem}
+.steps{counter-reset:s;list-style:none;padding:0;margin:12px 0 0;display:grid;gap:11px}
+.steps li{counter-increment:s;position:relative;padding-right:44px;font-size:.93rem;color:#cfdde6}
+.steps li::before{content:counter(s);position:absolute;right:0;top:2px;width:28px;height:28px;border-radius:50%;background:rgba(87,201,139,.14);
+  border:1px solid var(--grn);color:var(--grn2);display:grid;place-items:center;font-size:.8rem;font-weight:700}
+details{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:12px 14px;margin-bottom:10px}
+details summary{cursor:pointer;font-weight:600}
+details p{margin:8px 0 0;color:var(--mut);font-size:.9rem}
+footer{border-top:1px solid var(--line);padding:24px 0 40px;margin-top:18px;font-size:.86rem;color:var(--mut)}
+.finner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+@media(max-width:900px){
+  .hero .inner{grid-template-columns:1fr;gap:20px}
+  .scene{height:310px;width:100%;max-width:430px;margin-inline:auto}
+  .cap{display:none}
+  .nav ul{display:none}
+  .grid{grid-template-columns:1fr}
+  .res{grid-template-columns:1fr 1fr}
+  .calc{padding:16px}
+}
+@media(max-width:420px){.res{grid-template-columns:1fr}}
+
+.scene .wv{animation:pulse 2.4s ease-out infinite}
+.scene .wv.b{animation-delay:.8s}.scene .wv.c{animation-delay:1.6s}
+@keyframes pulse{0%{opacity:.15;transform:scale(.92)}45%{opacity:.85}100%{opacity:0;transform:scale(1.12)}}
+.scene svg .wv{transform-origin:60px 150px}
+.chart{width:100%;height:auto;display:block;margin-top:10px}
+.chart text{font-size:9px;fill:#8fa3b0}
+
+.scene .sling{stroke-linecap:round}
+.scene .shim{animation:shim 4.6s ease-in-out infinite}
+@keyframes shim{0%,100%{opacity:.25}50%{opacity:.75}}
+.scene .hgr{animation:tpulse 3.4s ease-in-out infinite}
+@keyframes tpulse{0%,100%{opacity:.45}50%{opacity:1}}
+table.dt td b{color:var(--grn2)}
+.flag{display:inline-block;border-radius:999px;padding:1px 9px;font-size:.74rem;font-weight:700}
+.flag.ok{background:rgba(87,201,139,.15);border:1px solid rgba(87,201,139,.5);color:#9ff0c4}
+.flag.warn{background:rgba(240,180,41,.15);border:1px solid rgba(240,180,41,.55);color:#ffd98a}
+.flag.bad{background:rgba(239,91,91,.15);border:1px solid rgba(239,91,91,.55);color:#ffb4b4}
+@media(max-width:560px){
+  .f .row{flex-wrap:wrap}
+  .f .row input[type=number]{order:1;flex:1 1 120px;width:auto}
+  .f .row .val{order:2;text-align:right}
+  .f .row input[type=range]{order:3;width:100%;flex:0 0 100%}
+  .f .row select{order:1;flex:1 1 140px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <div class="brand">Eng Amer Karim</div>
+    <ul>
+      <li><a href="#calc">الحاسبة</a></li>
+      <li><a href="#table">الكميات</a></li>
+      <li><a href="#method">طريقة الحساب</a></li>
+      <li><a href="#faq">أسئلة شائعة</a></li>
+      <li><a href="docs.html">التوثيق</a></li>
+    </ul>
+    <button class="snd" id="sndBtn" aria-pressed="false" type="button">الصوت: مقفول</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <div class="inner">
+      <div>
+        <div class="kicker">ورشة · لحام</div>
+        <h1>لحام — حاسبة لحام الزاوية ومعدن اللحام</h1>
+        <p class="lead">اكتب طول اللحام ومقاس الضلع وسُمك الصفيحة، والحاسبة تطلع سُمك الحلق، ووزن معدن اللحام، ووزن الإلكترود اللي هتحتاجه، وعدد الأوزان، وشدة التيار، ووقت اللحام.</p>
+        <div class="chips">
+          <span class="chip">سُمك الحلق</span>
+          <span class="chip">وزن المعدن</span>
+          <span class="chip">الإلكترود</span>
+          <span class="chip">التيار والوقت</span>
+        </div>
+      </div>
+
+      <div class="scene" id="scene" aria-label="وصلة T بلحام زاوية ومقاساتها">
+        <svg id="svg" viewBox="0 0 460 380" preserveAspectRatio="xMidYMid meet" role="img">
+          <defs>
+            <linearGradient id="gSky22" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#101a22"/><stop offset="1" stop-color="#0b1117"/>
+            </linearGradient>
+            <linearGradient id="gWeld" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#ffd08a"/><stop offset="1" stop-color="#c8873a"/>
+            </linearGradient>
+            <linearGradient id="gSteel22" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#4a5d6b"/><stop offset="1" stop-color="#2a3945"/>
+            </linearGradient>
+          </defs>
+          <rect x="0" y="0" width="460" height="380" fill="url(#gSky22)"/>
+          <g id="gPlates"></g>
+          <g id="gWeldG"></g>
+          <g id="gDims"></g>
+          <g id="gLabels"></g>
+        </svg>
+        <div class="sbadge" id="sbadge">—</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel calc" id="calc">
+    <h2>بيانات اللحام</h2>
+    <div class="presets" id="presets">
+      <button type="button" data-p="thin">ضلع ٣ · ٥ م</button>
+      <button type="button" data-p="std">ضلع ٦ · ١ م</button>
+      <button type="button" data-p="mid">ضلع ٨ · ١٠ م</button>
+      <button type="button" data-p="heavy">ضلع ١٠ · ٢ م</button>
+    </div>
+
+    <div class="grid">
+      <div class="f">
+        <label for="len">طول اللحام — م</label>
+        <div class="row"><input type="range" id="len" min="0.2" max="50" step="0.1" value="1"><input type="number" id="lenN" min="0.2" max="50" step="0.1" value="1"><span class="val" id="lenV">١٫٠</span></div>
+      </div>
+      <div class="f">
+        <label for="leg">مقاس الضلع — مم</label>
+        <div class="row"><input type="range" id="leg" min="3" max="12" step="1" value="6"><input type="number" id="legN" min="3" max="12" step="1" value="6"><span class="val" id="legV">٦</span></div>
+        <span class="hint">الضلع = طول ساق اللحام على الصفيحة.</span>
+      </div>
+
+      <div class="f">
+        <label for="thk">سُمك الصفيحة — مم</label>
+        <div class="row"><input type="range" id="thk" min="3" max="40" step="1" value="10"><input type="number" id="thkN" min="3" max="40" step="1" value="10"><span class="val" id="thkV">١٠</span></div>
+        <span class="hint">الضلع الأحسن ما يزيدش عن ٠٫٧ × سُمك الصفيحة.</span>
+      </div>
+      <div class="f">
+        <label for="elec">قطر الإلكترود</label>
+        <div class="row">
+          <select id="elec" style="background:var(--bg2);border:1px solid var(--line);color:var(--txt);border-radius:10px;padding:8px 10px;font:inherit;width:100%">
+            <option value="2.5">٢٫٥ مم</option>
+            <option value="3.2" selected>٣٫٢ مم</option>
+            <option value="4">٤ مم</option>
+          </select>
+          <span class="val" id="elecV">٣٫٢</span>
+        </div>
+        <span class="hint">القطر الأكبر بيشيل تيار أعلى وبيغطي ضلع أكبر.</span>
+      </div>
+    </div>
+
+    <div class="res" id="res">
+      <div class="kpi hero-k"><div class="k">وزن معدن اللحام</div><div class="v" id="oMass">—<span class="u"> كجم</span></div></div>
+      <div class="kpi"><div class="k">سُمك الحلق</div><div class="v" id="oThr">—<span class="u"> مم</span></div></div>
+      <div class="kpi"><div class="k">مساحة المقطع</div><div class="v" id="oArea">—<span class="u"> مم²</span></div></div>
+      <div class="kpi"><div class="k">وزن المتر</div><div class="v" id="oPer">—<span class="u"> كجم/م</span></div></div>
+      <div class="kpi"><div class="k">وزن الإلكترود</div><div class="v" id="oEl">—<span class="u"> كجم</span></div></div>
+      <div class="kpi"><div class="k">عدد الأوزان</div><div class="v" id="oPass">—</div></div>
+      <div class="kpi"><div class="k">شدة التيار</div><div class="v" id="oAmp">—<span class="u"> أمبير</span></div></div>
+      <div class="kpi"><div class="k">الحالة</div><div class="v" id="oState">—</div></div>
+    </div>
+    <div class="note" id="note">الحساب ده للزاوية القياسية ٤٥° ومعدن اللحام كثافته ٧٫٨٥ كجم/لتر، وكفاءة الإلكترود ٦٢٪ (الباقي رش وتنقيط وتغطية). للتصميم الإنشائي ارجع لكود اللحام ومهندس مؤهّل.</div>
+  </section>
+
+  <section class="blk" id="table">
+    <h2>الكميات بالتفصيل</h2>
+    <p class="muted">كل بند والقانون اللي طلع منه — تقدر تراجع أي رقم بنفسك قبل ما تشتري إلكترود.</p>
+    <div class="panel" style="padding:6px 14px 14px">
+      <table class="dt" id="unitTbl">
+        <thead><tr><th>البند</th><th>القيمة</th><th>المعادلة</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <div class="panel" style="padding:6px 14px 14px;margin-top:14px">
+      <table class="dt" id="legTbl">
+        <thead><tr><th>مقاس الضلع</th><th>الحلق (مم)</th><th>وزن المتر (كجم)</th><th>التيار (أمبير)</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="blk" id="method">
+    <h2>إزاي بنحسب</h2>
+    <ol class="steps">
+      <li><b>سُمك الحلق:</b> ٠٫٧٠٧ × الضلع — ده أضعف مقطع في اللحام، وعليه بيتحسب التصميم.</li>
+      <li><b>مساحة المقطع:</b> الضلع² ÷ ٢ (مثلث قائم).</li>
+      <li><b>وزن المتر:</b> المساحة × ١٠٠٠ مم × ٧٫٨٥ جرام/سم³ ÷ ١٠٠٠.</li>
+      <li><b>وزن الإلكترود:</b> وزن المعدن ÷ ٠٫٦٢ — لأن ٣٨٪ تقريباً بيروح رش وتنقيط وتغطية.</li>
+      <li><b>عدد الأوزان:</b> الضلع ÷ ٦ وتقريب لأعلى — فوق ٦ مم اللحام بيتعمل على أوزان.</li>
+      <li><b>التيار:</b> ٣٥ × قطر الإلكترود (٢٫٥ مم → ٨٧٫٥ أمبير، ٣٫٢ → ١١٢، ٤ → ١٤٠).</li>
+    </ol>
+  </section>
+
+  <section class="blk" id="faq">
+    <h2>أسئلة شائعة</h2>
+    <details><summary>ليه الحلق أقل من الضلع؟</summary><p>لأن اللحام مثلث: الضلع هو الساق على الصفيحة، والحلق هو أقصر مسافة من الجذر للسطح. الحلق = ٠٫٧٠٧ × الضلع، وده المقطع اللي بيتحسب عليه الإجهاد.</p></details>
+    <details><summary>الضلع الأقصى كام لسُمك معين؟</summary><p>القاعدة العملية إن الضلع ما يزيدش عن ٠٫٧ × سُمك الصفيحة الأرفع، عشان ما يحصلش انصهار ناقص عند الحرف. لو الضلع أكبر، الحاسبة بتنبهك.</p></details>
+    <details><summary>ليه وزن الإلكترود أكبر من وزن المعدن؟</summary><p>لأن جزء من الإلكترود بيطير رش، وجزء بيفضل في التغطية، وجزء في تبويزة النهاية. الكفاءة العملية للقطب المغطى ٦٠–٦٥٪، فبنقسم على ٠٫٦٢.</p></details>
+    <details><summary>التيار ده للتيار المستمر ولا المتردد؟</summary><p>القيم دي للمدى المتوسط اللي بيشتغل عليه أغلب الأقطاب، وبتتظبط حسب وضع اللحام ونوع القطب. الوضع الرأسي وفوق الرأس بيحتاج تيار أقل ١٠–١٥٪.</p></details>
+    <details><summary>الحساب ده معتمد للتصميم؟</summary><p>لأ، ده تقدير للكميات والتكلفة. تصميم الوصلات الملحومة بيرجع لكود اللحام ومهندس مؤهّل واختبارات الإجراءات.</p></details>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap finner">
+    <div>Eng Amer Karim — حاسبة لحام الزاوية ومعدن اللحام · <a href="docs.html">التوثيق</a></div>
+    <div>
+      <a href="https://eng-amer-karim.vercel.app/">الموقع</a> ·
+      <a href="https://cv-amer.vercel.app/">السيرة الذاتية</a> ·
+      <a href="https://github.com/amerkarimhm">GitHub</a>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+"use strict";
+var AR="٠١٢٣٤٥٦٧٨٩", LAT="0123456789";
+function ar(v,d){ if(v===null||v===undefined||isNaN(v)) return "—";
+  var s=Number(v).toFixed(d===undefined?1:d); var neg=s.charAt(0)==="-"; if(neg) s=s.slice(1);
+  var out=""; for(var i=0;i<s.length;i++){var c=s.charAt(i); var k=LAT.indexOf(c); out += (k>=0? AR.charAt(k) : (c==="."? "٫":c));}
+  return (neg?"−":"")+out; }
+function el(t,a){var e=document.createElementNS("http://www.w3.org/2000/svg",t); for(var k in a) e.setAttribute(k,a[k]); return e;}
+function $(id){return document.getElementById(id);}
+var RHO=7.85e-6, EFF=0.62;
+
+function compute(){
+  var L=Math.max(0.1,parseFloat($("lenN").value)||0);
+  var leg=Math.min(12,Math.max(3,parseFloat($("legN").value)||0));
+  var t=Math.max(3,parseFloat($("thkN").value)||0);
+  var d=parseFloat($("elec").value)||3.2;
+  var area=leg*leg/2;
+  var thr=0.707*leg;
+  var kgm=area*1000*RHO;
+  var mass=kgm*L;
+  var elw=mass/EFF;
+  var passes=Math.ceil(leg/6);
+  var amp=35*d;
+  var v=Math.max(0.08,0.5-0.04*leg);
+  var tmin=L/v*1.3;
+  var maxLeg=0.7*t;
+  var ok=leg<=maxLeg+1e-9;
+  var o={L:L,leg:leg,t:t,d:d,area:area,thr:thr,kgm:kgm,mass:mass,elw:elw,passes:passes,amp:amp,v:v,tmin:tmin,maxLeg:maxLeg,ok:ok};
+  window.__leham=o;
+
+  $("oMass").innerHTML=ar(mass,3)+'<span class="u"> كجم</span>';
+  $("oThr").innerHTML=ar(thr,2)+'<span class="u"> مم</span>';
+  $("oArea").innerHTML=ar(area,1)+'<span class="u"> مم²</span>';
+  $("oPer").innerHTML=ar(kgm,4)+'<span class="u"> كجم/م</span>';
+  $("oEl").innerHTML=ar(elw,2)+'<span class="u"> كجم</span>';
+  $("oPass").textContent=ar(passes,0)+" وزن";
+  $("oAmp").innerHTML=ar(amp,0)+'<span class="u"> أمبير</span>';
+
+  var st=$("oState"), note=$("note");
+  if(!ok){
+    st.innerHTML='<span class="flag warn">ضلع كبير</span>';
+    note.className="note warn";
+    note.textContent="الضلع "+ar(leg,0)+" مم أكبر من ٠٫٧ × سُمك الصفيحة ("+ar(maxLeg,1)+" مم) — اللحام بيبقى عرضة لانصهار ناقص عند الحرف. يا تنزّل الضلع لـ "+ar(Math.floor(maxLeg),0)+" مم يا تزوّد السُمك لـ "+ar(Math.ceil(leg/0.7),0)+" مم.";
+  } else {
+    st.innerHTML='<span class="flag ok">سليم</span>';
+    note.className="note";
+    note.textContent="ضلع "+ar(leg,0)+" مم على سُمك "+ar(t,0)+" مم سليم (الحد الأقصى "+ar(maxLeg,1)+" مم). الحلق "+ar(thr,2)+" مم، ووزن المعدن "+ar(mass,3)+" كجم على "+ar(L,1)+" م، ومحتاج إلكترود "+ar(elw,2)+" كجم (قطر "+ar(d,1)+" مم على "+ar(amp,0)+" أمبير). الوقت التقريبي "+ar(tmin,0)+" دقيقة على "+ar(passes,0)+" وزن.";
+  }
+  $("sbadge").className="sbadge"+(ok?"":" warn");
+  $("sbadge").textContent="ضلع "+ar(leg,0)+" مم · حلق "+ar(thr,1)+" مم · "+ar(mass,2)+" كجم";
+  drawScene(o);
+  drawTable(o);
+  drawLegs(o);
+}
+
+var gPlates=$("gPlates"), gWeldG=$("gWeldG"), gDims=$("gDims"), gLabels=$("gLabels");
+function drawScene(o){
+  gPlates.textContent=""; gWeldG.textContent=""; gDims.textContent=""; gLabels.textContent="";
+  var cx=230, baseY=236;
+  var tw=Math.max(16,Math.min(46,o.t*2.2));
+  gPlates.appendChild(el("rect",{x:74,y:baseY,width:312,height:tw,rx:2,fill:"url(#gSteel22)",stroke:"#5a7686","stroke-width":"1.4"}));
+  var vh=132;
+  gPlates.appendChild(el("rect",{x:cx-tw/2,y:baseY-vh,width:tw,height:vh,rx:2,fill:"url(#gSteel22)",stroke:"#5a7686","stroke-width":"1.4"}));
+  var s=Math.max(9,Math.min(30,o.leg*2.4));
+  gWeldG.appendChild(el("path",{d:"M"+(cx+tw/2)+" "+baseY+" L"+(cx+tw/2+s)+" "+baseY+" L"+(cx+tw/2)+" "+(baseY-s)+" Z",fill:"url(#gWeld)",stroke:"#ffd08a","stroke-width":"1"}));
+  gWeldG.appendChild(el("path",{d:"M"+(cx-tw/2)+" "+baseY+" L"+(cx-tw/2-s)+" "+baseY+" L"+(cx-tw/2)+" "+(baseY-s)+" Z",fill:"url(#gWeld)",stroke:"#ffd08a","stroke-width":"1",opacity:".75"}));
+  gWeldG.appendChild(el("line",{x1:cx+tw/2,y1:baseY,x2:cx+tw/2+s*0.707,y2:baseY-s*0.707,stroke:"#7a4a12","stroke-width":"1","stroke-dasharray":"3 3"}));
+  function lab(x,y,txt,fill,size,anchor,weight){
+    var e=el("text",{x:x,y:y,fill:fill||"#8fa3b0","font-size":size||"10","text-anchor":anchor||"middle"});
+    if(weight) e.setAttribute("font-weight",weight);
+    e.textContent=txt; gLabels.appendChild(e); return e;
+  }
+  var dy=baseY+tw+34;
+  gDims.appendChild(el("line",{x1:cx+tw/2,y1:dy,x2:cx+tw/2+s,y2:dy,stroke:"#f0b429","stroke-width":"1"}));
+  gDims.appendChild(el("line",{x1:cx+tw/2,y1:dy-5,x2:cx+tw/2,y2:dy+5,stroke:"#f0b429","stroke-width":"1"}));
+  gDims.appendChild(el("line",{x1:cx+tw/2+s,y1:dy-5,x2:cx+tw/2+s,y2:dy+5,stroke:"#f0b429","stroke-width":"1"}));
+  gDims.appendChild(el("line",{x1:cx+tw/2,y1:baseY,x2:cx+tw/2,y2:dy,stroke:"#f0b429","stroke-width":".8","stroke-dasharray":"3 3"}));
+  gDims.appendChild(el("line",{x1:cx+tw/2+s,y1:baseY,x2:cx+tw/2+s,y2:dy,stroke:"#f0b429","stroke-width":".8","stroke-dasharray":"3 3"}));
+  lab(cx+tw/2+s/2, dy+16, ar(o.leg,0)+" مم","#ffd08a","10","middle","700");
+  lab(cx, baseY-vh-10, "صفيحة رأسية","#728896","9","middle");
+  lab(80, baseY+tw+20, "صفيحة أفقية","#728896","9","end");
+
+  lab(230, 346, "مقطع في وصلة T · زاوية ٤٥°","#5f7482","9");
+  lab(230, 366, "الضلع "+ar(o.leg,0)+" مم · الحلق "+ar(o.thr,1)+" مم · السُمك "+ar(o.t,0)+" مم","#9ff0c4","10");
+}
+
+function drawTable(o){
+  var tb=$("unitTbl").querySelector("tbody"); tb.textContent="";
+  var rows=[
+    ["طول اللحام", ar(o.L,2)+" م", "المدخل"],
+    ["مقاس الضلع", ar(o.leg,0)+" مم", "المدخل"],
+    ["سُمك الحلق", ar(o.thr,2)+" مم", "٠٫٧٠٧ × "+ar(o.leg,0)],
+    ["مساحة المقطع", ar(o.area,1)+" مم²", ar(o.leg,0)+"² ÷ ٢"],
+    ["وزن المتر", ar(o.kgm,4)+" كجم/م", "المساحة × ١٠٠٠ × ٧٫٨٥"],
+    ["وزن المعدن", ar(o.mass,3)+" كجم", ar(o.kgm,4)+" × "+ar(o.L,2)],
+    ["وزن الإلكترود", ar(o.elw,3)+" كجم", ar(o.mass,3)+" ÷ ٠٫٦٢"],
+    ["عدد الأوزان", ar(o.passes,0), "الضلع ÷ ٦"],
+    ["شدة التيار", ar(o.amp,0)+" أمبير", "٣٥ × "+ar(o.d,1)],
+    ["سرعة اللحام", ar(o.v,2)+" م/دقيقة", "تقدير حسب الضلع"],
+    ["وقت اللحام", ar(o.tmin,0)+" دقيقة", ar(o.L,2)+" ÷ "+ar(o.v,2)+" × ١٫٣"],
+    ["أقصى ضلع للسُمك", ar(o.maxLeg,1)+" مم", "٠٫٧ × "+ar(o.t,0)]
+  ];
+  rows.forEach(function(r){
+    var tr=document.createElement("tr");
+    tr.innerHTML="<td>"+r[0]+"</td><td><b>"+r[1]+"</b></td><td class='muted'>"+r[2]+"</td>";
+    tb.appendChild(tr);
+  });
+}
+
+function drawLegs(o){
+  var tb=$("legTbl").querySelector("tbody"); tb.textContent="";
+  [4,6,8,10].forEach(function(leg){
+    var a=leg*leg/2, k=a*1000*RHO;
+    var hi=(leg===o.leg)?" style='background:rgba(87,201,139,.1)'":"";
+    var tr=document.createElement("tr");
+    tr.innerHTML="<tr"+hi+"><td>"+ar(leg,0)+" مم</td><td>"+ar(0.707*leg,2)+"</td><td>"+ar(k,4)+"</td><td>"+ar(35*o.d,0)+"</td></tr>";
+    tb.appendChild(tr);
+  });
+}
+
+var snd=false, actx=null;
+function beep(f,dur,vol){ if(!snd) return;
+  try{ if(!actx) actx=new (window.AudioContext||window.webkitAudioContext)();
+    var o=actx.createOscillator(), g=actx.createGain(); o.type="sine"; o.frequency.value=f; g.gain.value=vol||0.05;
+    o.connect(g); g.connect(actx.destination); o.start();
+    g.gain.exponentialRampToValueAtTime(0.0001, actx.currentTime+(dur||0.09));
+    o.stop(actx.currentTime+(dur||0.09)); }catch(e){} }
+
+function pair(rid,nid,vid,dec){
+  var r=$(rid), n=$(nid), v=$(vid);
+  function set(val){
+    val=Math.max(parseFloat(r.min), Math.min(parseFloat(r.max), val));
+    r.value=val; n.value=val; if(v) v.textContent=ar(val,dec);
+    compute();
+  }
+  r.addEventListener("input",function(){ set(parseFloat(r.value)); });
+  n.addEventListener("input",function(){ set(parseFloat(n.value)||0); });
+}
+pair("len","lenN","lenV",1); pair("leg","legN","legV",0); pair("thk","thkN","thkV",0);
+$("elec").addEventListener("change",function(){ $("elecV").textContent=ar(parseFloat(this.value),1); compute(); beep(560,.08,.045); });
+
+var PRESETS={
+  thin:{len:5,leg:3,thk:5,elec:2.5},
+  std:{len:1,leg:6,thk:10,elec:3.2},
+  mid:{len:10,leg:8,thk:12,elec:3.2},
+  heavy:{len:2,leg:10,thk:16,elec:4}
+};
+Array.prototype.forEach.call(document.querySelectorAll("#presets button"),function(b){
+  b.addEventListener("click",function(){
+    var p=PRESETS[b.getAttribute("data-p")]; if(!p) return;
+    Array.prototype.forEach.call(document.querySelectorAll("#presets button"),function(x){x.classList.remove("on");});
+    b.classList.add("on");
+    $("len").value=p.len; $("lenN").value=p.len; $("lenV").textContent=ar(p.len,1);
+    $("leg").value=p.leg; $("legN").value=p.leg; $("legV").textContent=ar(p.leg,0);
+    $("thk").value=p.thk; $("thkN").value=p.thk; $("thkV").textContent=ar(p.thk,0);
+    $("elec").value=String(p.elec); $("elecV").textContent=ar(p.elec,1);
+    compute(); beep(620,.1,.05);
+  });
+});
+$("sndBtn").addEventListener("click",function(){
+  snd=!snd; this.setAttribute("aria-pressed", snd?"true":"false");
+  this.textContent=snd?"الصوت: مفتوح":"الصوت: مقفول"; if(snd) beep(440,.1,.05);
+});
+document.querySelectorAll("#presets button")[0].classList.add("on");
+compute();
+})();
+</script>
+</body>
+</html>

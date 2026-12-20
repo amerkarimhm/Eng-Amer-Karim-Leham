@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>توثيق · حاسبة لحام القوس ومعدن اللحام — Eng Amer Karim</title>
+<meta name="description" content="صفحة التوثيق الكاملة لحاسبة لحام القوس: مقطع اللحام وحلقه، وزن معدن اللحام والإلكترود، عدد الأوزان، شدة التيار، وزمن اللحام — الرموز والوحدات والمعادلات والمصادر وحدود الاستخدام ومثال محلول — Eng Amer Karim">
+<link rel="canonical" href="https://amerkarimhm.github.io/Eng-Amer-Karim-Leham/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://eng-amer-karim.vercel.app/#person",
+  "name": "Eng Amer Karim",
+  "alternateName": [
+    "Amer Karim Ahmed Hamdy",
+    "بشمهندس عامر كريم",
+    "Amer Karim",
+    "Eng. Amer Karim",
+    "عامر كريم",
+    "AK125"
+  ],
+  "identifier": "AK125",
+  "givenName": "Amer",
+  "familyName": "Karim",
+  "honorificPrefix": "Eng.",
+  "jobTitle": "Student Engineer",
+  "description": "Egyptian engineering student (class of 2027) and developer, Qalyubia, Egypt; creator of 870 public engineering and educational projects.",
+  "url": "https://eng-amer-karim.vercel.app/",
+  "mainEntityOfPage": "https://eng-amer-karim.vercel.app/",
+  "image": "https://eng-amer-karim.vercel.app/amer.jpg",
+  "nationality": { "@type": "Country", "name": "Egypt" },
+  "address": { "@type": "PostalAddress", "addressLocality": "Qalyubia", "addressCountry": "EG" },
+  "knowsAbout": [
+    "Web development",
+    "JavaScript",
+    "Physics simulations",
+    "Mathematics",
+    "Chemistry",
+    "Engineering calculations",
+    "Educational technology",
+    "3D graphics (three.js)"
+  ],
+  "sameAs": [
+    "https://cv-amer.vercel.app/",
+    "https://github.com/amerkarim114-hab",
+    "https://github.com/amerkarimhm",
+    "https://www.youtube.com/@Elfolazy",
+    "https://www.instagram.com/amer_karim181/",
+    "https://www.facebook.com/eng.amer.karim.eg",
+    "https://huggingface.co/AmerKarim114",
+    "https://sites.google.com/view/engamerkarim",
+    "https://amer-karim-projects.pages.dev/",
+    "https://eng-amer-karim.vercel.app/all-projects/"
+  ]
+}
+</script>
+<style>
+*{box-sizing:border-box}
+:root{--bg:#0b1220;--card:#101b2d;--line:#1e2f47;--ink:#e9f0fb;--mut:#96a7c2;--gold:#ffd08a;--mint:#8ff0b8;--blue:#9fc7ff}
+body{margin:0;background:radial-gradient(1000px 520px at 85% -10%,#132340 0%,var(--bg) 60%);color:var(--ink);
+ font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic",Arial,sans-serif;line-height:1.85}
+.wrap{max-width:940px;margin:0 auto;padding:0 18px}
+header{position:sticky;top:0;background:rgba(9,16,29,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:9}
+.hd{display:flex;align-items:center;gap:14px;padding-block:12px;flex-wrap:wrap}
+.brand{font-weight:800}
+.back{margin-inline-start:auto;color:#cfe0ff;text-decoration:none;background:#16233a;border:1px solid var(--line);
+ border-radius:999px;padding:6px 13px;font-size:.88rem}
+.back:hover{border-color:#33507d}
+h1{font-size:1.9rem;line-height:1.4;margin:26px 0 6px}
+.sub{color:var(--mut);margin:0 0 22px}
+h2{font-size:1.22rem;margin:34px 0 8px;padding-top:10px;border-top:1px solid var(--line)}
+h3{font-size:1rem;margin:18px 0 4px;color:#cfe0ff}
+p{color:#c8d6ea}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:12px 0}
+ul,ol{color:#c8d6ea;padding-inline-start:22px}
+li{margin:5px 0}
+table{width:100%;border-collapse:collapse;font-size:.9rem;margin:10px 0}
+th,td{text-align:start;padding:8px 10px;border-bottom:1px solid #1a2942;vertical-align:top}
+th{background:#0d1930;color:#b9c9e4;font-size:.84rem}
+tr:last-child td{border-bottom:none}
+code{background:#0b1626;border:1px solid #1d2f49;border-radius:6px;padding:1px 6px;font-size:.9em;color:#cfe6ff;direction:ltr;unicode-bidi:isolate}
+.eq{background:#0b1626;border:1px solid #1d2f49;border-inline-start:3px solid var(--blue);border-radius:10px;
+ padding:9px 12px;margin:8px 0;direction:ltr;text-align:left;font-family:"Consolas","Courier New",monospace;
+ font-size:.92rem;color:#d8ecff;overflow-x:auto}
+.eq b{color:var(--gold)}
+.note{background:#0b1a2c;border:1px solid #1e3350;border-inline-start:3px solid var(--mint);border-radius:10px;padding:11px 14px;color:#c8d8ef;font-size:.92rem}
+.warn{background:#241a0d;border-color:#5a3f1c;border-inline-start-color:#ffb86b;color:#ffd9a8}
+.num{direction:ltr;display:inline-block}
+footer{border-top:1px solid var(--line);margin-top:34px;padding:20px 0 34px;color:var(--mut);font-size:.88rem}
+footer a{color:#a9c4ea;text-decoration:none;margin-inline-end:12px}
+footer a:hover{color:#e8f0ff}
+@media(max-width:600px){h1{font-size:1.45rem}.eq{font-size:.84rem}}
+</style>
+</head>
+
+<body>
+<header>
+  <div class="wrap hd">
+    <div class="brand">Eng Amer Karim</div>
+    <a class="back" href="index.html">← رجوع للحاسبة</a>
+  </div>
+</header>
+
+<div class="wrap">
+  <h1>توثيق — حاسبة لحام القوس ومعدن اللحام</h1>
+  <p class="sub">كل رقم في الحاسبة مكتوب هنا بمعادلته ورمز كل متغير ووحدته، مع حدود الاستخدام ومثال محلول بالأرقام. الصفحة دي مرجع الحساب نفسه، مش شرح تسويقي.</p>
+
+  <h2>الفكرة في سطرين</h2>
+  <p>ضلع اللحام بيحدد مقطعها (مثلث متساوي الساقين) وطول حلقها، والمقطع × كثافة الصلب × الطول بيدّي وزن معدن اللحام. وبعدين وزن الإلكترود = وزن المعدن ÷ كفاءة الإيداع، وعدد الأوزان، وشدة التيار من قطر الإلكترود، وزمن اللحام من سرعة التقدّم.</p>
+
+  <h2>١. الرموز والوحدات</h2>
+  <div class="card">
+  <table>
+    <thead><tr><th>الرمز</th><th>المعنى</th><th>الوحدة</th></tr></thead>
+    <tbody>
+      <tr><td><code>L</code></td><td>طول خط اللحام</td><td>م <span class="num">(m)</span></td></tr>
+      <tr><td><code>a</code></td><td>ضلع اللحام (ساق المثلث)</td><td>مم <span class="num">(mm)</span></td></tr>
+      <tr><td><code>t</code></td><td>سُمك المعدن</td><td>مم <span class="num">(mm)</span></td></tr>
+      <tr><td><code>d</code></td><td>قطر الإلكترود</td><td>مم <span class="num">(mm)</span></td></tr>
+      <tr><td><code>A<sub>w</sub></code></td><td>مقطع اللحام = a²/2</td><td>مم² <span class="num">(mm²)</span></td></tr>
+      <tr><td><code>t<sub>h</sub></code></td><td>حلق اللحام = ٠٫٧٠٧ × a</td><td>مم</td></tr>
+      <tr><td><code>&#961;</code></td><td>كثافة الصلب = <span class="num">7.85e-6</span></td><td>كجم/مم³</td></tr>
+      <tr><td><code>m<sub>w</sub></code></td><td>وزن معدن اللحام للمتر</td><td>كجم/م <span class="num">(kg/m)</span></td></tr>
+      <tr><td><code>M<sub>w</sub></code></td><td>وزن معدن اللحام الكلي</td><td>كجم</td></tr>
+      <tr><td><code>&#951;</code></td><td>كفاءة الإيداع = <span class="num">0.62</span></td><td>—</td></tr>
+      <tr><td><code>M<sub>e</sub></code></td><td>وزن الإلكترود المطلوب</td><td>كجم</td></tr>
+      <tr><td><code>n<sub>p</sub></code></td><td>عدد الأوزان (كل ٦ مم ضلع)</td><td>وزن</td></tr>
+      <tr><td><code>I</code></td><td>شدة التيار = ٣٥ × d</td><td>أمبير <span class="num">(A)</span></td></tr>
+      <tr><td><code>v</code></td><td>سرعة التقدّم = ٠٫٥ − ٠٫٠٤ × a</td><td>م/دقيقة</td></tr>
+      <tr><td><code>t<sub>min</sub></code></td><td>زمن اللحام</td><td>دقيقة</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>٢. المعادلات خطوة بخطوة</h2>
+
+  <h3>الخطوة ١ — المقطع والحلق</h3>
+  <div class="eq">A_w = a² / 2</div>
+  <div class="eq">t_h = 0.707 × a</div>
+  <p>لحام الزاوية (fillet) مقطعه مثلث قائم متساوي الساقين، فمساحته نصف مربع الضلع. وحلق اللحام = الضلع × جا ٤٥° = ٠٫٧٠٧ × الضلع.</p>
+
+  <h3>الخطوة ٢ — وزن المعدن والإلكترود</h3>
+  <div class="eq">m_w = A_w × 1000 × &#961;        (كجم/م)</div>
+  <div class="eq">M_w = m_w × L                    (كجم)</div>
+  <div class="eq">M_e = M_w / &#951;                (كجم)</div>
+  <p>المقطع بالمم² × ١٠٠٠ مم لكل متر = حجم المتر بالمم³، × الكثافة = الوزن. وكفاءة الإيداع معناها إن جزء من الإلكترود بيتفقد كسلك وشوائب، فبتشتري أكتر من وزن المعدن.</p>
+
+  <h3>الخطوة ٣ — الأوزان والتيار والزمن</h3>
+  <div class="eq">n_p = ceil( a / 6 )</div>
+  <div class="eq">I = 35 × d                        (أمبير)</div>
+  <div class="eq">v = 0.5 &#8722; 0.04 × a             (م/دقيقة)</div>
+  <div class="eq">t_min = L / v × 1.3</div>
+  <p>الوزن الواحد بيعمل حوالى ٦ مم ضلع. والتيار تقريب شائع ٣٥ أمبير لكل مم قطر إلكترود. وسرعة التقدّم بتقل لما الضلع يكبر، ومعامل ١٫٣ بيغطي الوقت الضايع بين الأوزان.</p>
+
+  <h3>الخطوة ٤ — تحقق سُمك المعدن</h3>
+  <div class="eq">a_max = 0.7 × t</div>
+  <p>ضلع اللحام مينفعش يزيد عن ٠٫٧ × سُمك المعدن في اللحام التناكي — أكبر من كده بيبقى خطر على المعدن نفسه.</p>
+
+  <h2>٣. مثال محلول بالأرقام</h2>
+  <div class="card">
+    <p>خط لحام <span class="num">1 m</span> · ضلع <span class="num">6 mm</span> · سُمك <span class="num">10 mm</span> · إلكترود <span class="num">3.2 mm</span>:</p>
+    <ul>
+      <li><span class="num">A_w = 36 ÷ 2 = 18 mm²</span> · <span class="num">t_h = 0.707 × 6 = 4.24 mm</span></li>
+      <li><span class="num">m_w = 18 × 1000 × 7.85e-6 = 0.1413 kg/m</span> → <span class="num">M_w = 0.141 kg</span></li>
+      <li><span class="num">M_e = 0.141 ÷ 0.62 = 0.228 kg</span></li>
+      <li><span class="num">n_p = ceil(6 ÷ 6) = 1</span> وزن · <span class="num">I = 35 × 3.2 = 112 A</span></li>
+      <li><span class="num">v = 0.5 − 0.24 = 0.26 m/min</span> → <span class="num">t_min = 1 ÷ 0.26 × 1.3 = 5 min</span></li>
+      <li><span class="num">a_max = 0.7 × 10 = 7 mm</span> ≥ ٦ مم → التصميم سليم</li>
+    </ul>
+  </div>
+
+  <h2>٤. المصادر</h2>
+  <div class="card">
+    <ul>
+      <li><b>كثافة الصلب <span class="num">7.85 g/cm³</span>:</b> قيمة قياسية للصلب.</li>
+      <li><b>حلق اللحام <span class="num">0.707a</span>:</b> علاقة هندسية من زاوية ٤٥° — مقطع مثلث قائم متساوي الساقين.</li>
+      <li><b>كفاءة الإيداع <span class="num">0.62</span>:</b> قيمة شائعة للإلكترود المغطى (SMAW) — تختلف حسب نوع الإلكترود ووضعه.</li>
+      <li><b>التيار <span class="num">35 A/mm</span> · السرعة <span class="num">0.5 − 0.04a</span> · معامل الوقت <span class="num">1.3</span>:</b> أرقام <b>تقديرية</b> شائعة للمعاينة، مش منقولة من جدول مُصنّع ولا من كود.</li>
+      <li><b>حد الضلع <span class="num">0.7t</span>:</b> قاعدة تصميم شائعة للحام التناكي (أقصى ضلع بالنسبة لسُمك العنصر الأرق).</li>
+    </ul>
+    <div class="note warn">بصراحة: كفاءة الإيداع والتيار والسرعة ومعامل الوقت أرقام <b>تقديرية شائعة</b>، مش منقولة برقم جدول من كود أو كتالوج إلكترودات. الصفحة مش تصميم وصلات معتمد: مفيش حساب إجهادات اللحام ولا نوع الإلكترود ولا وضع اللحام ولا التبريد ولا التشقق، ومفيش بديل عن WPS وإجراء مُعتمد.</div>
+  </div>
+
+  <h2>٥. حدود الاستخدام — إمتى النتيجة مش دقيقة</h2>
+  <div class="card">
+    <ul>
+      <li><b>لحام زاوية بس (fillet).</b> اللحام التناكي (butt) مقطعه مختلف تمامًا ومحتاج حساب تاني.</li>
+      <li><b>مقطع مثلث منتظم.</b> اللحام المحدب (convex) أو المقعر مش داخل الحساب.</li>
+      <li><b>مفيش حساب إجهادات.</b> الحاسبة كميات ومدخلات تشغيل، مش تحقق إنشائي للوصلة.</li>
+      <li><b>السرعة والتيار تقديرية.</b> القيم الحقيقية من WPS وكتالوج الإلكترود وظروف الورشة.</li>
+      <li><b>مش بديل عن مُشرف لحام مُعتمد أو WPS.</b></li>
+    </ul>
+  </div>
+
+  <h2>٦. حدود الإدخال</h2>
+  <div class="card">
+    <table>
+      <thead><tr><th>المدخل</th><th>المدى</th><th>لو خرجت عن المدى</th></tr></thead>
+      <tbody>
+        <tr><td>طول خط اللحام</td><td><span class="num">0.2 – 50 m</span></td><td>بيتقص على أقرب حد</td></tr>
+        <tr><td>ضلع اللحام</td><td><span class="num">3 – 12 mm</span></td><td>بيتقص على أقرب حد</td></tr>
+        <tr><td>سُمك المعدن</td><td><span class="num">3 – 40 mm</span></td><td>بيتقص على أقرب حد</td></tr>
+        <tr><td>قطر الإلكترود</td><td><span class="num">2.5 · 3.2 · 4 mm</span></td><td>اختيار من القائمة</td></tr>
+        <tr><td>خانة فاضية أو نص</td><td>—</td><td>بترجع للحد الأدنى بدل NaN</td></tr>
+      </tbody>
+    </table>
+    <p>مفيش حالة بتطلّع NaN أو بتعلّق الحساب. ولو الضلع أكبر من ٠٫٧ × السُمك الحاسبة بتحذّر إن اللحام أكبر من المسموح للمعدن.</p>
+  </div>
+
+  <div class="foot">Eng Amer Karim — حاسبة لحام القوس ومعدن اللحام · <a href="index.html">الحاسبة</a></div>
+</div>
+</body>
+</html>
